@@ -12,6 +12,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <script>
+  // Apply the saved theme before the stylesheets load to avoid a light flash.
+  try {
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  } catch (error) {
+    // Keep the default light theme if browser storage is unavailable.
+  }
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
