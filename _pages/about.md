@@ -2,78 +2,11 @@
 permalink: /
 title: "About"
 author_profile: true
+body_class: profile-home
 redirect_from: 
   - /about/
   - /about.html
 ---
-
-<style>
-  @media screen and (min-width: 1600px) {
-    .page {
-      transform: translateX(-5rem);
-    }
-  }
-
-  .home-news {
-    margin-top: 1.7rem;
-    padding-top: 0.35rem;
-  }
-
-  .home-news h2 {
-    margin-bottom: 0.65rem;
-    padding-bottom: 0.28rem;
-    color: #174d78;
-    font-size: 1.05rem;
-    line-height: 1.25;
-    border-bottom: 1px solid #d7e2ea;
-  }
-
-  .news-list {
-    display: grid;
-    gap: 0.48rem;
-  }
-
-  .news-item {
-    display: grid;
-    grid-template-columns: 5.6rem minmax(0, 1fr);
-    gap: 0.68rem;
-    align-items: center;
-    min-height: 4.5rem;
-    padding: 0.44rem 0.72rem;
-    border: 1px solid #d9e2ea;
-    border-left: 4px solid #2c6f9e;
-    border-radius: 6px;
-    background: #f8fbfd;
-  }
-
-  .home-news .news-date {
-    color: #174d78;
-    font-size: 0.64rem;
-    font-weight: 800;
-    line-height: 1.25;
-    letter-spacing: 0;
-    text-transform: uppercase;
-  }
-
-  .home-news .news-text {
-    margin: 0;
-    color: #263746;
-    font-size: 0.7rem;
-    line-height: 1.3;
-  }
-
-  .home-news .news-text strong {
-    color: #142236;
-    font-weight: 800;
-  }
-
-  @media screen and (max-width: 520px) {
-    .news-item {
-      grid-template-columns: 1fr;
-      gap: 0.28rem;
-    }
-  }
-</style>
 
 <!--
 

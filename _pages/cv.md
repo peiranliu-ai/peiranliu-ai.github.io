@@ -3,17 +3,10 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+body_class: profile-cv
 redirect_from:
   - /resume
 ---
-
-<style>
-  @media screen and (min-width: 1600px) {
-    .archive {
-      transform: translateX(-5rem);
-    }
-  }
-</style>
 
 {% include base_path %}
 
