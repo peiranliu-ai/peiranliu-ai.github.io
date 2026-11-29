@@ -8,8 +8,7 @@ excerpt: LLM, Ergonomics, Lifting risks
 research_tags:
   - HFE
   - Human Centric AI
-  - Software
-  - Data
+  - Algorithms
   - Agents
 date: 2025-09-13
 venue: 'Proceedings of the Human Factors and Ergonomics Society Annual Meeting'

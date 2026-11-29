@@ -9,8 +9,7 @@ research_tags:
   - Wearable Sensors
   - HFE
   - Human Centric AI
-  - Software
-  - Data
+  - Algorithms
 date: 2025-09-01
 venue: 'Applied Ergonomics'
 paperurl: 'https://www.sciencedirect.com/science/article/abs/pii/S0003687025000493'

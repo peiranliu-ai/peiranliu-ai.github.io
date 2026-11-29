@@ -7,7 +7,7 @@ excerpt: Computer vision, Lifting risk prediction
 research_tags:
   - HFE
   - Human Centric AI
-  - Software
+  - Algorithms
 date: 2024-09-01
 venue: 'Proceedings of the Human Factors and Ergonomics Society Annual Meeting'
 paperurl: 'http://academicpages.github.io/files/paper3.pdf'
