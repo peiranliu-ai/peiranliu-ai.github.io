@@ -17,25 +17,22 @@ Education
 
 Work experience
 ======
-* 2024 - Present: Research Assistant
-  * Purdue University
-  * Supervisor: [Denny Yu](https://www.linkedin.com/in/dennyzyu)
-
-* June 2025 - August 2025: Research Scientist [Intern]
-  * SpatialVerse
-  * Supervisor: Zihan Zhou
-
-* April 2025 - June 2025: Product Research and Development [Intern]
-  * Coohom
-  * Supervisor: Tianzhe Long
-
-* May 2024 - August 2024: Research Scientist [Intern]
-  * Zhejiang University
-  * Supervisor: Jianwei Yin
-
-* May 2023 - August 2023: Product Manager [Intern]
-  * BrainCo Inc
-  * Supervisors: Yang Zhang and [Jinchen Yang](https://www.linkedin.com/in/jinchen-yang-phd-70746a51/)
+<ol class="tl work" aria-labelledby="work-experience" role="list">
+  {% for job in site.data.cv_work %}
+  <li class="row{% if job.current %} is-current{% endif %}">
+    <div class="date">{{ job.dates | escape }}</div>
+    <div class="entry">
+      {% assign logo_path = job.logo | prepend: '/images/logos/' %}
+      <img class="logo" src="{{ logo_path | relative_url }}" alt="">
+      <div>
+        <h3 class="role">{{ job.role | escape }}{% if job.intern %} <span class="pill">INTERN</span>{% endif %}</h3>
+        <div class="org">{{ job.organization | escape }}</div>
+        <div class="sup">{{ job.supervision | markdownify }}</div>
+      </div>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
 
 
 <!--

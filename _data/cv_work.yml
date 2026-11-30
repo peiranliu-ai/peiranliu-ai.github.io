@@ -1,0 +1,34 @@
+- dates: "2024 \u2013 Present"
+  role: Research Assistant
+  organization: Purdue University
+  supervision: "Supervisor: [Denny Yu](https://www.linkedin.com/in/dennyzyu)"
+  logo: purdue.png
+  current: true
+
+- dates: "Jun \u2013 Aug 2025"
+  role: Research Scientist
+  organization: SpatialVerse
+  supervision: "Supervisor: Zihan Zhou"
+  logo: spatialverse.png
+  intern: true
+
+- dates: "Apr \u2013 Jun 2025"
+  role: Product Research and Development
+  organization: Coohom
+  supervision: "Supervisor: Tianzhe Long"
+  logo: coohom.ico
+  intern: true
+
+- dates: "May \u2013 Aug 2024"
+  role: Research Scientist
+  organization: Zhejiang University
+  supervision: "Supervisor: Jianwei Yin"
+  logo: zju.svg
+  intern: true
+
+- dates: "May \u2013 Aug 2023"
+  role: Product Manager
+  organization: BrainCo Inc
+  supervision: "Supervisors: Yang Zhang and [Jinchen Yang](https://www.linkedin.com/in/jinchen-yang-phd-70746a51/)"
+  logo: brainco.ico
+  intern: true
