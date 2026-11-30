@@ -36,22 +36,22 @@
   <circle class="orbit-center-ring" cx="234" cy="205" r="58"/>
   <text class="orbit-center__label" x="234" y="197"><tspan>Human</tspan><tspan x="234" dy="24">Centric AI</tspan></text>
 
-  <g class="orbit-pill" transform="translate(6.09 115.5)" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Algorithms">
-    <rect width="222" height="44" rx="22"/>
-    <circle cx="61" cy="22" r="15"/>
-    <g class="orbit-pill__icon" transform="translate(53 14) scale(0.6667)">{% include lucide/code-xml.svg %}</g>
-    <text x="83" y="22">Algorithms</text>
+  <g class="orbit-pill" transform="translate(42.09 111.5)" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Algorithms">
+    <rect width="150" height="52" rx="26"/>
+    <circle cx="26" cy="26" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/code-xml.svg %}</g>
+    <text x="49" y="26">Algorithms</text>
   </g>
-  <g class="orbit-pill" transform="translate(239.91 115.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
-    <rect width="222" height="44" rx="22"/>
-    <circle cx="23" cy="22" r="15"/>
-    <g class="orbit-pill__icon" transform="translate(15 14) scale(0.6667)">{% include lucide/database.svg %}</g>
-    <text x="45" y="22">Dataset / Benchmark</text>
+  <g class="orbit-pill" transform="translate(275.91 111.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
+    <rect width="150" height="52" rx="26"/>
+    <circle cx="26" cy="26" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/database.svg %}</g>
+    <text x="49"><tspan x="49" y="17">Dataset /</tspan><tspan x="49" y="35">Benchmark</tspan></text>
   </g>
-  <g class="orbit-pill" transform="translate(178 318)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
-    <rect width="112" height="44" rx="22"/>
-    <circle cx="23" cy="22" r="15"/>
-    <g class="orbit-pill__icon" transform="translate(15 14) scale(0.6667)">{% include lucide/bot.svg %}</g>
-    <text x="45" y="22">Agents</text>
+  <g class="orbit-pill" transform="translate(178 314)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
+    <rect width="112" height="52" rx="26"/>
+    <circle cx="23" cy="26" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(15 18) scale(0.6667)">{% include lucide/bot.svg %}</g>
+    <text x="45" y="26">Agents</text>
   </g>
 </svg>
