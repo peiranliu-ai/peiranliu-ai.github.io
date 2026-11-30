@@ -1,0 +1,46 @@
+<figure class="home-research-hero">
+  <video class="home-research-hero__media" poster="{{ include.hero.poster | relative_url }}" data-src="{{ include.hero.video | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <figcaption class="home-research-hero__statement">{{ include.hero.statement | escape }}</figcaption>
+  <button class="home-research-hero__control" type="button" aria-label="Play research video" title="Play research video" hidden>
+    <i class="fa-solid fa-play" aria-hidden="true"></i>
+  </button>
+</figure>
+<script>
+  (() => {
+    const hero = document.currentScript.previousElementSibling;
+    const video = hero.querySelector('video');
+    const control = hero.querySelector('button');
+    const icon = control.querySelector('i');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const start = () => {
+      if (!video.hasAttribute('src')) video.src = video.dataset.src;
+      video.play().catch(() => {});
+    };
+    const updateControl = () => {
+      const label = video.paused ? 'Play research video' : 'Pause research video';
+      control.setAttribute('aria-label', label);
+      control.title = label;
+      icon.classList.toggle('fa-play', video.paused);
+      icon.classList.toggle('fa-pause', !video.paused);
+    };
+
+    video.addEventListener('play', updateControl);
+    video.addEventListener('pause', updateControl);
+    video.addEventListener('error', () => { control.hidden = true; });
+    control.addEventListener('click', () => {
+      if (video.paused) start();
+      else video.pause();
+    });
+    reducedMotion.addEventListener('change', event => {
+      if (event.matches) video.pause();
+    });
+    control.hidden = false;
+
+    if (!reducedMotion.matches) {
+      window.addEventListener('load', () => {
+        if (!reducedMotion.matches && !video.hasAttribute('src')) start();
+      }, { once: true });
+    }
+  })();
+</script>

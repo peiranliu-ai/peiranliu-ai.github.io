@@ -3,6 +3,10 @@ permalink: /
 title: "About"
 author_profile: true
 body_class: profile-home
+research_hero:
+  video: /assets/videos/research-hero.mp4
+  poster: /assets/videos/research-hero.jpg
+  statement: "Toward human–AI systems that understand, assist, and protect the people who work alongside them."
 redirect_from: 
   - /about/
   - /about.html
