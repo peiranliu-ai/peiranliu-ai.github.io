@@ -5,15 +5,15 @@
       <stop class="orbit-hub-highlight"/>
       <stop class="orbit-hub-edge" offset="100%"/>
     </radialGradient>
-    <linearGradient id="flywheel-algorithms-arc" gradientUnits="userSpaceOnUse" x1="166.5" y1="88.08" x2="301.5" y2="88.08">
+    <linearGradient id="flywheel-algorithms-arc" gradientUnits="userSpaceOnUse" x1="170.62" y1="85.8" x2="297.38" y2="85.8">
       <stop class="orbit-arc-tail"/>
       <stop class="orbit-arc-head" offset="100%"/>
     </linearGradient>
-    <linearGradient id="flywheel-dataset-arc" gradientUnits="userSpaceOnUse" x1="366.95" y1="181.56" x2="301.5" y2="321.91">
+    <linearGradient id="flywheel-dataset-arc" gradientUnits="userSpaceOnUse" x1="360.03" y1="156.62" x2="285.66" y2="329.72">
       <stop class="orbit-arc-tail"/>
       <stop class="orbit-arc-head" offset="100%"/>
     </linearGradient>
-    <linearGradient id="flywheel-agents-arc" gradientUnits="userSpaceOnUse" x1="166.5" y1="321.91" x2="101.05" y2="181.56">
+    <linearGradient id="flywheel-agents-arc" gradientUnits="userSpaceOnUse" x1="201.34" y1="335.99" x2="105.61" y2="163.28">
       <stop class="orbit-arc-tail"/>
       <stop class="orbit-arc-head" offset="100%"/>
     </linearGradient>
@@ -27,28 +27,28 @@
   <circle class="orbit-halo" cx="234" cy="205" r="76"/>
 
   <g class="orbit-arcs" fill="none" stroke-width="3" stroke-linecap="round" marker-end="url(#flywheel-arrow)">
-    <path d="M166.5 88.08 A135 135 0 0 1 301.5 88.08" stroke="url(#flywheel-algorithms-arc)"/>
-    <path d="M366.95 181.56 A135 135 0 0 1 301.5 321.91" stroke="url(#flywheel-dataset-arc)"/>
-    <path d="M166.5 321.91 A135 135 0 0 1 101.05 181.56" stroke="url(#flywheel-agents-arc)"/>
+    <path d="M170.62 85.8 A135 135 0 0 1 297.38 85.8" stroke="url(#flywheel-algorithms-arc)"/>
+    <path d="M360.03 156.62 A135 135 0 0 1 285.66 329.72" stroke="url(#flywheel-dataset-arc)"/>
+    <path d="M201.34 335.99 A135 135 0 0 1 105.61 163.28" stroke="url(#flywheel-agents-arc)"/>
   </g>
 
   <circle class="orbit-center" cx="234" cy="205" r="64" fill="url(#flywheel-hub)"/>
   <circle class="orbit-center-ring" cx="234" cy="205" r="58"/>
   <text class="orbit-center__label" x="234" y="197"><tspan>Human</tspan><tspan x="234" dy="24">Centric AI</tspan></text>
 
-  <g class="orbit-pill" transform="translate(42.09 111.5)" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Algorithms">
+  <g class="orbit-pill" transform="translate(16.11 96.5)" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Algorithms">
     <rect width="150" height="52" rx="26"/>
     <circle cx="26" cy="26" r="15"/>
     <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/code-xml.svg %}</g>
     <text x="49" y="26">Algorithms</text>
   </g>
-  <g class="orbit-pill" transform="translate(275.91 111.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
+  <g class="orbit-pill" transform="translate(301.89 96.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
     <rect width="150" height="52" rx="26"/>
     <circle cx="26" cy="26" r="15"/>
     <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/database.svg %}</g>
     <text x="49"><tspan x="49" y="17">Dataset /</tspan><tspan x="49" y="35">Benchmark</tspan></text>
   </g>
-  <g class="orbit-pill" transform="translate(178 314)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
+  <g class="orbit-pill" transform="translate(178 344)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
     <rect width="112" height="52" rx="26"/>
     <circle cx="23" cy="26" r="15"/>
     <g class="orbit-pill__icon" transform="translate(15 18) scale(0.6667)">{% include lucide/bot.svg %}</g>
