@@ -501,6 +501,24 @@ html[data-theme="dark"] .ai-panel {
   stop-color: var(--accent);
 }
 
+.orbit-arcs path {
+  stroke-dasharray: 14 10;
+  stroke-linecap: round;
+  animation: orbit-flow 1.2s linear infinite;
+}
+
+@keyframes orbit-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-arcs path {
+    animation: none;
+  }
+}
+
 .orbit-arrowhead {
   fill: var(--accent);
 }
