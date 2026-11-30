@@ -102,7 +102,7 @@ body_class: profile-research
           <p class="selected-publication__meta">Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
           <div class="selected-publication__tags" aria-label="Research interest tags">
             {% for tag in post.research_tags %}
-              <span class="selected-publication__tag">{{ tag }}</span>
+              <span class="selected-publication__tag selected-publication__tag--{{ tag | slugify }}">{{ tag }}</span>
             {% endfor %}
           </div>
         </article>
