@@ -1,0 +1,58 @@
+<svg class="orbit" viewBox="0 0 480 403" role="group" aria-labelledby="flywheel-title">
+  <title id="flywheel-title">Human Centric AI: Dataset / Benchmark to Agents to Algorithms and back</title>
+  <defs>
+    <radialGradient id="flywheel-hub" cx="36%" cy="28%" r="74%">
+      <stop class="orbit-hub-highlight"/>
+      <stop class="orbit-hub-edge" offset="100%"/>
+    </radialGradient>
+    <linearGradient id="flywheel-algorithms-arc" gradientUnits="userSpaceOnUse" x1="182.88" y1="80.05" x2="285.12" y2="80.05">
+      <stop class="orbit-arc-tail"/>
+      <stop class="orbit-arc-head" offset="100%"/>
+    </linearGradient>
+    <linearGradient id="flywheel-dataset-arc" gradientUnits="userSpaceOnUse" x1="360.03" y1="156.62" x2="306.04" y2="319.17">
+      <stop class="orbit-arc-tail"/>
+      <stop class="orbit-arc-head" offset="100%"/>
+    </linearGradient>
+    <linearGradient id="flywheel-agents-arc" gradientUnits="userSpaceOnUse" x1="161.96" y1="319.17" x2="107.97" y2="156.62">
+      <stop class="orbit-arc-tail"/>
+      <stop class="orbit-arc-head" offset="100%"/>
+    </linearGradient>
+    <marker id="flywheel-arrow" viewBox="0 0 13 14" refX="4" refY="7" markerWidth="13" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path class="orbit-arrowhead" d="M0 0l13 7L0 14Z"/>
+    </marker>
+  </defs>
+
+  <circle class="orbit-disc" cx="234" cy="205" r="171"/>
+  <circle class="orbit-guide" cx="234" cy="205" r="106"/>
+  <circle class="orbit-halo" cx="234" cy="205" r="76"/>
+
+  <!-- Arc endpoints follow the 135-unit ring, with 16 units of clearance around each pill box. -->
+  <g class="orbit-arcs" fill="none" stroke-width="9" stroke-linecap="round" marker-end="url(#flywheel-arrow)">
+    <path d="M182.88 80.05 A135 135 0 0 1 285.12 80.05" stroke="url(#flywheel-algorithms-arc)"/>
+    <path d="M360.03 156.62 A135 135 0 0 1 306.04 319.17" stroke="url(#flywheel-dataset-arc)"/>
+    <path d="M161.96 319.17 A135 135 0 0 1 107.97 156.62" stroke="url(#flywheel-agents-arc)"/>
+  </g>
+
+  <circle class="orbit-center" cx="234" cy="205" r="64" fill="url(#flywheel-hub)"/>
+  <circle class="orbit-center-ring" cx="234" cy="205" r="58"/>
+  <text class="orbit-center__label" x="234" y="197"><tspan>Human</tspan><tspan x="234" dy="24">Centric AI</tspan></text>
+
+  <g class="orbit-pill" transform="translate(57.58 96.22)" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Algorithms">
+    <rect width="146" height="44" rx="22"/>
+    <circle cx="23" cy="22" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(15 14) scale(0.6667)">{% include lucide/code-xml.svg %}</g>
+    <text x="45" y="22">Algorithms</text>
+  </g>
+  <g class="orbit-pill" transform="translate(226.42 96.22)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
+    <rect width="222" height="44" rx="22"/>
+    <circle cx="23" cy="22" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(15 14) scale(0.6667)">{% include lucide/database.svg %}</g>
+    <text x="45" y="22">Dataset / Benchmark</text>
+  </g>
+  <g class="orbit-pill" transform="translate(178 318)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
+    <rect width="112" height="44" rx="22"/>
+    <circle cx="23" cy="22" r="15"/>
+    <g class="orbit-pill__icon" transform="translate(15 14) scale(0.6667)">{% include lucide/bot.svg %}</g>
+    <text x="45" y="22">Agents</text>
+  </g>
+</svg>

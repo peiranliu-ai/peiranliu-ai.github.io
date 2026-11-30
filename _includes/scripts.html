@@ -1,3 +1,7 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js?v={{ site.time | date: '%s' }}"></script>
 
+{% if page.mathjax or page.plotly or page.mermaid %}
+  {% include content-scripts.html %}
+{% endif %}
+
 {% include analytics.html %}

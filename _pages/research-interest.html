@@ -8,74 +8,69 @@ body_class: profile-research
 
 {% include base_path %}
 
-<div class="research-focus" aria-label="Research interest overview">
-  <section class="hdt-pillar" aria-label="Human digital twin research interests">
-    <h2>Human Digital Twin</h2>
-    <p class="hdt-pillar__lead">The Digital Twin is a digital replica of the physical entity in the real world, which leverages big data and cloud/edge computing to benefit human machine system. My research is constructing high-fidelity human digital twins to understand and optimize human-machine interaction.</p>
+<section class="hdt-pillar" aria-label="Human digital twin research interests">
+  <h2>Human Digital Twin</h2>
+  <p class="hdt-pillar__lead">The Digital Twin is a digital replica of the physical entity in the real world, which leverages big data and cloud/edge computing to benefit human machine system. My research is constructing high-fidelity human digital twins to understand and optimize human-machine interaction.</p>
 
-    <div class="hdt-modules">
-      <div class="hdt-module research-filter-card" data-research-filter="wearable-sensors" data-research-label="Wearable Sensors" role="button" tabindex="0" aria-pressed="false">
-        <h3 class="hdt-module__title">
-          <span class="hdt-module__icon">{% include lucide/watch.svg %}</span>
-          Wearable Sensors
-        </h3>
-        <div class="hdt-tags">
-          <span class="hdt-tag">Physiological sensor data</span>
-          <span class="hdt-tag">Kinematic sensor data</span>
-        </div>
-      </div>
-
-      <div class="hdt-module research-filter-card" data-research-filter="hfe" data-research-label="Human Factors and Ergonomics (HFE)" role="button" tabindex="0" aria-pressed="false">
-        <h3 class="hdt-module__title">
-          <span class="hdt-module__icon">{% include lucide/users.svg %}</span>
-          Human Factors and Ergonomics (HFE)
-        </h3>
-        <div class="hdt-tags">
-          <span class="hdt-tag">Human factors</span>
-          <span class="hdt-tag">Physical ergonomics</span>
-          <span class="hdt-tag">Cognitive modeling</span>
-          <span class="hdt-tag">Physical modeling</span>
-        </div>
-      </div>
-
-      <div class="hdt-module research-filter-card" data-research-filter="human-centric-ai" data-research-label="Human Centric AI" role="button" tabindex="0" aria-pressed="false">
-        <h3 class="hdt-module__title">
-          <span class="hdt-module__icon">{% include lucide/brain-circuit.svg %}</span>
-          Human Centric AI
-        </h3>
-        <div class="hdt-tags">
-          <span class="hdt-tag">Agents</span>
-          <span class="hdt-tag">Dataset/ Benchmark</span>
-          <span class="hdt-tag">Algorithms</span>
-        </div>
+  <div class="hdt-modules">
+    <div class="hdt-module research-filter-card" data-research-filter="wearable-sensors" role="button" tabindex="0" aria-pressed="false">
+      <h3 class="hdt-module__title">
+        <span class="hdt-module__icon">{% include lucide/watch.svg %}</span>
+        Wearable Sensors
+      </h3>
+      <div class="hdt-tags">
+        <span class="hdt-tag">Physiological sensor data</span>
+        <span class="hdt-tag">Kinematic sensor data</span>
       </div>
     </div>
-  </section>
 
-  <section class="ai-panel" aria-label="Human centric AI research interests">
-    <p class="orbit-title">AI Flying Wheel for Human Digital Twin</p>
-    <div class="orbit">
-      <div class="orbit-center">Human<br>Centric AI</div>
-      <div class="orbit-label orbit-label--data">Dataset/<br>Benchmark</div>
-      <div class="orbit-label orbit-label--agents">Agents</div>
-      <div class="orbit-label orbit-label--software">Algorithms</div>
+    <div class="hdt-module research-filter-card" data-research-filter="hfe" role="button" tabindex="0" aria-pressed="false">
+      <h3 class="hdt-module__title">
+        <span class="hdt-module__icon">{% include lucide/users.svg %}</span>
+        Human Factors and Ergonomics (HFE)
+      </h3>
+      <div class="hdt-tags">
+        <span class="hdt-tag">Human factors</span>
+        <span class="hdt-tag">Physical ergonomics</span>
+        <span class="hdt-tag">Cognitive modeling</span>
+        <span class="hdt-tag">Physical modeling</span>
+      </div>
     </div>
-    <div class="wheel-legend" aria-label="AI flying wheel components">
-      <div class="wheel-legend__item wheel-legend__item--software research-filter-card" data-research-filter="algorithms" data-research-label="Algorithms" role="button" tabindex="0" aria-pressed="false">
+
+    <div class="hdt-module research-filter-card" data-research-filter="human-centric-ai" role="button" tabindex="0" aria-pressed="false">
+      <h3 class="hdt-module__title">
+        <span class="hdt-module__icon">{% include lucide/brain-circuit.svg %}</span>
+        Human Centric AI
+      </h3>
+      <div class="hdt-tags">
+        <span class="hdt-tag">Agents</span>
+        <span class="hdt-tag">Dataset/ Benchmark</span>
+        <span class="hdt-tag">Algorithms</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ai-panel" aria-label="Human centric AI research interests">
+  <p class="orbit-title">AI Flywheel for Human Digital Twin</p>
+  <div class="ai-panel__content">
+    {% include research-flywheel.svg %}
+    <div class="wheel-legend" aria-label="AI flywheel components">
+      <div class="wheel-legend__item wheel-legend__item--software research-filter-card" data-research-filter="algorithms" role="button" tabindex="0" aria-pressed="false">
         <span class="wheel-legend__icon">{% include lucide/code-xml.svg %}</span>
         <div class="wheel-legend__body">
           <h3>Algorithms</h3>
           <p>Algorithms, computer vision, lightweight models, large language models, foundation models</p>
         </div>
       </div>
-      <div class="wheel-legend__item wheel-legend__item--data research-filter-card" data-research-filter="dataset-benchmark" data-research-label="Dataset/ Benchmark" role="button" tabindex="0" aria-pressed="false">
+      <div class="wheel-legend__item wheel-legend__item--data research-filter-card" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false">
         <span class="wheel-legend__icon">{% include lucide/database.svg %}</span>
         <div class="wheel-legend__body">
           <h3>Dataset/ Benchmark</h3>
           <p>Multimodal signals, vision and language communication data, benchmarks</p>
         </div>
       </div>
-      <div class="wheel-legend__item wheel-legend__item--agents research-filter-card" data-research-filter="agents" data-research-label="Agents" role="button" tabindex="0" aria-pressed="false">
+      <div class="wheel-legend__item wheel-legend__item--agents research-filter-card" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false">
         <span class="wheel-legend__icon">{% include lucide/bot.svg %}</span>
         <div class="wheel-legend__body">
           <h3>Agents</h3>
@@ -83,16 +78,15 @@ body_class: profile-research
         </div>
       </div>
     </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <section class="selected-publications" aria-label="Selected publications">
   <div class="selected-publications__header">
     <h2>Selected Publications</h2>
-    <div class="selected-publications__count" id="selected-publications-count">Showing all</div>
+    <div class="selected-publications__count" id="selected-publications-count" role="status">Showing all</div>
   </div>
-  <p class="selected-publications__hint">💡 Hover over a research module card above to preview related publications. Click to lock the selection; click the same card again to clear it.</p>
-  <p class="selected-publications__status" id="selected-publications-status">Showing all selected publications.</p>
+  <p class="selected-publications__hint">💡 Hover over a research card or flywheel pill to preview publications. Select it to keep the filter, or select it again to clear.</p>
 
   <div class="selected-publications__list" id="selected-publications-list">
     {% for post in site.publications reversed %}
@@ -121,20 +115,20 @@ body_class: profile-research
   (function () {
     var cards = Array.prototype.slice.call(document.querySelectorAll('[data-research-filter]'));
     var publications = Array.prototype.slice.call(document.querySelectorAll('.selected-publication'));
-    var status = document.getElementById('selected-publications-status');
     var count = document.getElementById('selected-publications-count');
-    var lockedFilter = null;
+    var activeFilter = null;
+    var previewFilter = null;
 
     function setCardState(filter) {
       cards.forEach(function (card) {
         var isActive = filter && card.dataset.researchFilter === filter;
         card.classList.toggle('is-active', isActive);
         card.classList.toggle('is-dimmed', Boolean(filter) && !isActive);
-        card.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        card.setAttribute('aria-pressed', card.dataset.researchFilter === activeFilter ? 'true' : 'false');
       });
     }
 
-    function applyFilter(filter, label, locked) {
+    function applyFilter(filter) {
       var visibleCount = 0;
 
       publications.forEach(function (pub) {
@@ -146,45 +140,39 @@ body_class: profile-research
 
       setCardState(filter);
       count.textContent = filter ? visibleCount + ' related' : 'Showing all';
-      status.textContent = filter
-        ? (locked ? 'Locked to ' : 'Previewing ') + label + ' related publications.'
-        : 'Showing all selected publications.';
-    }
-
-    function clearFilter() {
-      lockedFilter = null;
-      applyFilter(null, null, false);
     }
 
     cards.forEach(function (card) {
       var filter = card.dataset.researchFilter;
-      var label = card.dataset.researchLabel;
 
-      card.addEventListener('mouseenter', function () {
-        if (!lockedFilter) applyFilter(filter, label, false);
-      });
+      function selectFilter() {
+        activeFilter = activeFilter === filter ? null : filter;
+        previewFilter = null;
+        applyFilter(activeFilter);
+      }
 
-      card.addEventListener('mouseleave', function () {
-        if (!lockedFilter) clearFilter();
-      });
-
-      card.addEventListener('click', function () {
-        if (lockedFilter === filter) {
-          clearFilter();
-        } else {
-          lockedFilter = filter;
-          applyFilter(filter, label, true);
+      card.addEventListener('pointerenter', function (event) {
+        if (event.pointerType === 'mouse') {
+          previewFilter = filter;
+          applyFilter(previewFilter);
         }
       });
+
+      card.addEventListener('pointerleave', function (event) {
+        if (event.pointerType === 'mouse' && previewFilter === filter) {
+          previewFilter = null;
+          applyFilter(activeFilter);
+        }
+      });
+
+      card.addEventListener('click', selectFilter);
 
       card.addEventListener('keydown', function (event) {
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
-          card.click();
+          if (!event.repeat) selectFilter();
         }
       });
     });
-
-    applyFilter(null, null, false);
   })();
 </script>
