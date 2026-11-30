@@ -26,7 +26,9 @@ author:
   avatar           : "touxiang.png"
   name             : "Peiran Liu"
   pronouns         : # example: "she/her"  
-  bio              : 
+  bio              : |-
+    PhD Student
+    Industrial Engineering
   location         : "West Lafayette, IN"
   employer         : "Purdue University"
   uri              : # URL
