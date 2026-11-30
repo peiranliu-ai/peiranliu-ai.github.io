@@ -1,9 +1,11 @@
 <figure class="home-research-hero">
-  <video class="home-research-hero__media" poster="{{ include.hero.poster | relative_url }}" data-src="{{ include.hero.video | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <div class="home-research-hero__frame">
+    <video class="home-research-hero__media" poster="{{ include.hero.poster | relative_url }}" data-src="{{ include.hero.video | relative_url }}" muted loop playsinline preload="none" aria-hidden="true"></video>
+    <button class="home-research-hero__control" type="button" aria-label="Play research video" title="Play research video" hidden>
+      <i class="fa-solid fa-play" aria-hidden="true"></i>
+    </button>
+  </div>
   <figcaption class="home-research-hero__statement">{{ include.hero.statement | escape }}</figcaption>
-  <button class="home-research-hero__control" type="button" aria-label="Play research video" title="Play research video" hidden>
-    <i class="fa-solid fa-play" aria-hidden="true"></i>
-  </button>
 </figure>
 <script>
   (() => {
