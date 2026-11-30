@@ -306,31 +306,37 @@ h3 {
 }
 
 .profile-research {
-  --pillar-wearable-sensors: #c7e4ca;
-  --pillar-hfe: #d6cd95;
-  --pillar-human-centric-ai: #79b6d8;
-  --pillar-ink: #1f2937;
+  --pillar-wearable-sensors: #DDEBDD;
+  --pillar-hfe: #F2EACB;
+  --pillar-human-centric-ai: #D6E5F0;
 }
 
 .hdt-module[data-research-filter="wearable-sensors"],
 .selected-publication__tag--wearable-sensors {
   --pillar-color: var(--pillar-wearable-sensors);
+  --pillar-ink: #3F6A49;
+  --pillar-border: #c7e4ca;
 }
 
 .hdt-module[data-research-filter="hfe"],
 .selected-publication__tag--hfe {
   --pillar-color: var(--pillar-hfe);
+  --pillar-ink: #7A6A2C;
+  --pillar-border: #d6cd95;
 }
 
 .hdt-module[data-research-filter="human-centric-ai"],
 .selected-publication__tag--human-centric-ai {
   --pillar-color: var(--pillar-human-centric-ai);
+  --pillar-ink: #3B6585;
+  --pillar-border: #79b6d8;
 }
 
 .selected-publication__tag--algorithms,
 .selected-publication__tag--dataset-benchmark,
 .selected-publication__tag--agents {
-  --pillar-color: color-mix(in srgb, var(--pillar-human-centric-ai) 60%, transparent);
+  --pillar-color: #E6EEF4;
+  --pillar-ink: #4F7390;
 }
 
 .hdt-module {
@@ -353,7 +359,7 @@ h3 {
 
 .hdt-module.research-filter-card:hover,
 .hdt-module.research-filter-card.is-active {
-  border-color: var(--pillar-color, var(--accent));
+  border-color: var(--pillar-border, var(--accent));
 }
 
 .research-filter-card.is-active[aria-pressed="true"] {
@@ -417,7 +423,7 @@ h3 {
   background: var(--pillar-color, var(--tag-bg));
   color: var(--pillar-ink, var(--accent));
   font-size: 0.63rem;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.25;
 }
 
@@ -741,7 +747,7 @@ html[data-theme="dark"] .ai-panel {
   background: var(--pillar-color, var(--tag-bg));
   color: var(--pillar-ink, var(--accent));
   font-size: 0.54rem;
-  font-weight: 800;
+  font-weight: 500;
   line-height: 1.2;
 }
 
