@@ -502,14 +502,14 @@ html[data-theme="dark"] .ai-panel {
 }
 
 .orbit-arcs path {
-  stroke-dasharray: 14 10;
+  stroke-dasharray: 6 8;
   stroke-linecap: round;
-  animation: orbit-flow 1.2s linear infinite;
+  animation: orbit-flow 1s linear infinite;
 }
 
 @keyframes orbit-flow {
   to {
-    stroke-dashoffset: -24;
+    stroke-dashoffset: -14;
   }
 }
 

@@ -17,7 +17,7 @@
       <stop class="orbit-arc-tail"/>
       <stop class="orbit-arc-head" offset="100%"/>
     </linearGradient>
-    <marker id="flywheel-arrow" viewBox="0 0 13 14" refX="4" refY="7" markerWidth="13" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+    <marker id="flywheel-arrow" viewBox="0 0 13 14" refX="4" refY="7" markerWidth="10" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
       <path class="orbit-arrowhead" d="M0 0l13 7L0 14Z"/>
     </marker>
   </defs>
@@ -26,7 +26,7 @@
   <circle class="orbit-guide" cx="234" cy="205" r="106"/>
   <circle class="orbit-halo" cx="234" cy="205" r="76"/>
 
-  <g class="orbit-arcs" fill="none" stroke-width="9" stroke-linecap="round" marker-end="url(#flywheel-arrow)">
+  <g class="orbit-arcs" fill="none" stroke-width="3" stroke-linecap="round" marker-end="url(#flywheel-arrow)">
     <path d="M166.5 88.08 A135 135 0 0 1 301.5 88.08" stroke="url(#flywheel-algorithms-arc)"/>
     <path d="M366.95 181.56 A135 135 0 0 1 301.5 321.91" stroke="url(#flywheel-dataset-arc)"/>
     <path d="M166.5 321.91 A135 135 0 0 1 101.05 181.56" stroke="url(#flywheel-agents-arc)"/>
