@@ -70,16 +70,8 @@
     }
   }
 
-  a {
-    text-decoration: underline;
-
-    &:hover {
-      text-decoration: underline;
-
-      img {
-        box-shadow: 0 0 10px rgba(#000, 0.25);
-      }
-    }
+  a:hover img {
+    box-shadow: 0 0 10px rgba(#000, 0.25);
   }
 
   dt {
@@ -102,6 +94,19 @@
   blockquote + .small {
     margin-top: -1.5em;
     padding-left: 1.25rem;
+  }
+}
+
+.page__content,
+.archive {
+  a[href]:where(:not(.btn, [role="button"], [rel="permalink"], nav *, .sidebar *)) {
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+
+    &:hover,
+    &:focus-visible {
+      border-bottom-color: currentColor;
+    }
   }
 }
 

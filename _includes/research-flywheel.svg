@@ -1,5 +1,5 @@
 <svg class="orbit" viewBox="0 0 480 403" role="group" aria-labelledby="flywheel-title">
-  <title id="flywheel-title">Human Centric AI: Dataset / Benchmark to Agents to Algorithms and back</title>
+  <title id="flywheel-title">Human Centric AI: Dataset/Benchmark to Agents to Algorithms and back</title>
   <defs>
     <radialGradient id="flywheel-hub" cx="36%" cy="28%" r="74%">
       <stop class="orbit-hub-highlight"/>
@@ -42,11 +42,11 @@
     <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/code-xml.svg %}</g>
     <text x="49" y="26">Algorithms</text>
   </g>
-  <g class="orbit-pill" transform="translate(301.89 96.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset / Benchmark">
+  <g class="orbit-pill" transform="translate(301.89 96.5)" data-research-filter="dataset-benchmark" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Dataset/Benchmark">
     <rect width="150" height="52" rx="26"/>
     <circle cx="26" cy="26" r="15"/>
     <g class="orbit-pill__icon" transform="translate(18 18) scale(0.6667)">{% include lucide/database.svg %}</g>
-    <text x="49"><tspan x="49" y="17">Dataset /</tspan><tspan x="49" y="35">Benchmark</tspan></text>
+    <text x="49"><tspan x="49" y="17">Dataset/</tspan><tspan x="49" y="35">Benchmark</tspan></text>
   </g>
   <g class="orbit-pill" transform="translate(178 344)" data-research-filter="agents" role="button" tabindex="0" aria-pressed="false" aria-controls="selected-publications-list" aria-label="Agents">
     <rect width="112" height="52" rx="26"/>

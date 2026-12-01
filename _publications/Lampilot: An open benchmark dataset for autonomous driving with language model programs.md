@@ -8,7 +8,7 @@ excerpt: LLM, Autonomous Driving, Transportation
 research_tags:
   - HFE
   - Human Centric AI
-  - Dataset/ Benchmark
+  - Dataset/Benchmark
   - Agents
 date: 2024-3-1
 venue: 'IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)'

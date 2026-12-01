@@ -8,7 +8,7 @@ excerpt: Autonomous driving, embodied AI, human-autonomy teaming, human-centric 
 research_tags:
   - Human Centric AI
   - Algorithms
-  - Dataset/ Benchmark
+  - Dataset/Benchmark
   - Agents
 date: 2026-04-08
 venue: 'Proceedings of the IEEE'
