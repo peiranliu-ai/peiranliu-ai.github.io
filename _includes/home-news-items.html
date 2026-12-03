@@ -1,0 +1,8 @@
+<div class="news-list">
+  {% for item in include.items %}
+    <article class="news-item">
+      <div class="news-date">{{ item.date | escape }}</div>
+      <p class="news-text">{{ item.text }}</p>
+    </article>
+  {% endfor %}
+</div>

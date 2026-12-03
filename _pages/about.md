@@ -66,47 +66,17 @@ More info about configuring Academic Pages can be found in [the guide](https://a
 
 I am a third-year PhD student at [Edwardson School of Industrial Engineering](https://engineering.purdue.edu/IE), [Purdue University](https://www.purdue.edu/), under guidance of [Prof. Denny Yu](https://engineering.purdue.edu/IE/people/ptProfile?resource_id=134078). I hold a Bachelor’s degree in Information Systems from the University of Florida. I worked as an intern at [BrainCo](https://brainco.tech/#/) in 2023, and [Coohom](https://www.coohom.com/) and [SpatialVerse](https://www.spatial-verse.com/) in 2025. My research focuses on safety & usability in transportation and healthcare with AI and digital twin.
 
+{% assign recent_news = site.data.home_news | slice: 0, 5 %}
+{% assign older_news = site.data.home_news | slice: 5, site.data.home_news.size %}
 <section class="home-news" aria-label="News">
   <h2>News</h2>
-  <div class="news-list">
-    <article class="news-item">
-      <div class="news-date">October 2026</div>
-      <p class="news-text">🎉 Our work <strong>“Monitoring the Progress of Human-Centered Teaming Communication with Keep Talking Simulation”</strong> has been accepted to the IEEE International Conference on Systems, Man, and Cybernetics (SMC) 2026 in Bellevue.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">July 2026</div>
-      <p class="news-text">🎉 We were awarded 750,000 ACCESS Credits for GPU/HPC computing resources by the NSF ACCESS Discover Research Computing Allocation, CIS261243, for <strong>“Clinically Meaningful Temporal Segments of Long Unstructured Laparoscopic Robotic Videos”</strong>. PI: Vaneet Aggarwal; Co-PI: Peiran Liu, Purdue University. July 2026–July 2027.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">May 2026</div>
-      <p class="news-text">🎙️ Our work <strong>“Automated Assessment of PPE Compliance with Fast Lightweight Deep Learning Based Computer Vision”</strong> is presented at the IISE Annual Conference 2026 in Arlington, TX.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">October 2025</div>
-      <p class="news-text">🎙️ Our work <strong>“Are LLMs the New Ergonomists? Predicting Lifting Risks with LLMs And Machine Learning”</strong> is presented at ASPIRE&mdash;The HFES International Annual Meeting 2025 in Chicago.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">March 2025</div>
-      <p class="news-text">🎙️ Our work <strong>“Large Language Models for surgical simulation and education”</strong> is presented at the ACS Surgeons and Engineers: A Dialogue on Surgical Simulation Meeting 2025 in Chicago.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">September 2024</div>
-      <p class="news-text">📌 Our work <strong>“Computer vision embedded post-processing algorithm on lifting risks”</strong> is presented at ASPIRE&mdash;The HFES International Annual Meeting 2024 in Phoenix.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">June 2024</div>
-      <p class="news-text">📌 Our work <strong>“Are LLMs the New Ergonomists? Predicting Lifting Risks with LLMs And Machine Learning”</strong> is presented at the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2024 in Seattle.</p>
-    </article>
-
-    <article class="news-item">
-      <div class="news-date">March 2024</div>
-      <p class="news-text">📌 Our work <strong>“Computer vision and tactile glove: A multimodal model in lifting task risk assessment”</strong> is presented at the 27th Annual Applied Ergonomics Conference (AEC) 2024 in Louisville, KY.</p>
-    </article>
-  </div>
+  {% include home-news-items.html items=recent_news %}
+  {% if older_news.size > 0 %}
+    <details class="news-archive">
+      <summary class="news-archive__toggle" aria-label="Older news" title="Older news">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 5h10l-5 6z" fill="currentColor"></path></svg>
+      </summary>
+      {% include home-news-items.html items=older_news %}
+    </details>
+  {% endif %}
 </section>

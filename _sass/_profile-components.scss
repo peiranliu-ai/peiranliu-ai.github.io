@@ -314,6 +314,49 @@ h3 {
   font-weight: 800;
 }
 
+.news-archive {
+  margin-top: 0.55rem;
+}
+
+.news-archive__toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid var(--card-border);
+  border-radius: 50%;
+  background: var(--card-bg);
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:hover {
+    border-color: currentColor;
+    background: var(--tag-bg);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+.news-archive[open] {
+  .news-archive__toggle {
+    margin-bottom: 0.55rem;
+
+    svg {
+      transform: rotate(180deg);
+    }
+  }
+}
+
 @media screen and (max-width: 520px) {
   .news-item {
     grid-template-columns: 1fr;
